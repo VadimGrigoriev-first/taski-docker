@@ -11,8 +11,6 @@ DEBUG = True
 ALLOWED_HOSTS = ['localhost', '84.201.129.198']
 
 
-# Application definition
-
 INSTALLED_APPS = [
     'api.apps.ApiConfig',
     'django.contrib.admin',
